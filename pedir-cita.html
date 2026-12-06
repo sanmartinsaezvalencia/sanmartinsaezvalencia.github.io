@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pedir cita · San Martín Sáez · Reparación y limpieza de ordenadores</title>
+<meta name="description" content="Pide cita para reparar o limpiar tu ordenador.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Exo+2:ital,wght@1,700;1,800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="cabecera"><div class="contenedor">
+<a class="marca" href="index.html">San Martín Sáez</a>
+<nav aria-label="Principal"><ul class="menu"><li><a href="index.html">Inicio</a></li><li><a href="sobre-nosotros.html">Sobre nosotros</a></li><li><a href="ofertas.html">Ofertas</a></li><li><a href="pedir-cita.html" aria-current="page">Pedir cita</a></li></ul></nav>
+</div></header>
+<main>
+<section class="pagina"><div class="contenedor">
+<h2>Pedir cita</h2>
+<p>Cuéntanos qué necesita tu ordenador y la fecha que te viene bien. Te confirmaremos la cita por correo electrónico.</p>
+<!-- Pendiente: conectar el formulario a un servicio de envío (action) -->
+<form class="formulario" action="#" method="post">
+<div class="campo"><label for="nombre">Nombre y apellidos</label><input type="text" id="nombre" name="nombre" autocomplete="name" required></div>
+<div class="campo"><label for="email">Correo electrónico</label><input type="email" id="email" name="email" autocomplete="email" required></div>
+<div class="campo"><label for="servicio">Oferta</label><select id="servicio" name="servicio" required><option value="" disabled selected>Elige una oferta</option><option>Limpieza de hardware completa</option><option>Pasta térmica nueva</option><option>Instalación de sistema operativo + drivers</option><option>Pack limpieza + pasta térmica</option><option>Pack limpieza + SO y drivers</option><option>Pack completo de los 3</option><option>Servicio personalizado</option><option>No lo sé, necesito consejo</option></select></div>
+<div class="campo"><label for="fecha">Fecha preferida</label><input type="date" id="fecha" name="fecha" required></div>
+<div class="campo ancho"><label for="mensaje">¿Qué le ocurre a tu ordenador?</label><textarea id="mensaje" name="mensaje" placeholder="Marca y modelo, sistema operativo y qué problema notas."></textarea></div>
+<div class="campo ancho"><label class="legal" for="privacidad"><input type="checkbox" id="privacidad" name="privacidad" required><span>Acepto que San Martín Sáez use mis datos para gestionar la cita.</span></label></div>
+<button class="boton" type="submit">Pedir cita</button>
+</form></div></section>
+</main>
+<footer class="pie"><div class="contenedor">
+<a class="instagram" href="https://www.instagram.com/sanmartinsaezvalencia/" target="_blank" rel="noopener" aria-label="Instagram de San Martín Sáez">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+</a>
+<p>© 2026 San Martín Sáez.</p>
+</div></footer>
+</body>
+</html>

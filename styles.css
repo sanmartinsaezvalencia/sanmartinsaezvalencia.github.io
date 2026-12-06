@@ -1,0 +1,104 @@
+/* San Martín Sáez · tema oscuro a juego con el logo */
+:root{
+  --fondo:#01080f; --panel:#06141d; --linea:#12313d;
+  --texto:#e8f3f6; --suave:#9db5bc; --cian:#19e3d4; --cian-osc:#0fb3a8;
+  --titulos:"Exo 2","Segoe UI",system-ui,sans-serif;
+  --cuerpo:"Segoe UI",system-ui,-apple-system,Roboto,sans-serif;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;min-height:100vh;display:flex;flex-direction:column;background:var(--fondo);color:var(--texto);font:1.0625rem/1.65 var(--cuerpo)}
+main{flex:1}
+h1,h2,h3{font-family:var(--titulos);font-style:italic;line-height:1.1;margin:0 0 .75rem;letter-spacing:-.01em}
+h2{font-size:clamp(2rem,4.5vw,3rem);font-weight:700}
+h3{font-size:1.3rem;font-weight:700}
+p{margin:0 0 1rem;max-width:62ch;color:var(--suave)}
+a{color:var(--cian)}
+:focus-visible{outline:3px solid var(--cian);outline-offset:3px}
+.contenedor{width:min(100% - 2.5rem,1040px);margin-inline:auto}
+.oculto{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+
+/* Cabecera */
+.cabecera{position:sticky;top:0;z-index:10;background:rgba(1,8,15,.88);backdrop-filter:blur(10px);border-bottom:1px solid var(--linea)}
+.cabecera .contenedor{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.4rem 2rem;padding-block:.8rem}
+.marca{font:italic 800 1.25rem var(--titulos);color:#fff;text-decoration:none}
+.menu{display:flex;flex-wrap:wrap;gap:.2rem 1.5rem;list-style:none;margin:0;padding:0}
+.menu a{color:var(--texto);text-decoration:none;font-weight:600;padding-block:.25rem;border-bottom:2px solid transparent}
+.menu a:hover{color:var(--cian)}
+.menu a[aria-current="page"]{color:var(--cian);border-bottom-color:var(--cian)}
+
+/* Botones */
+.boton{display:inline-block;padding:.85rem 1.7rem;border-radius:999px;border:0;background:var(--cian);color:#012026;font:700 1rem var(--cuerpo);text-decoration:none;cursor:pointer;box-shadow:0 0 24px rgba(25,227,212,.35);transition:background .2s}
+.boton:hover{background:#6ff3e8}
+.boton--borde{background:transparent;color:var(--cian);box-shadow:inset 0 0 0 2px var(--cian)}
+.boton--borde:hover{background:rgba(25,227,212,.12)}
+
+/* Inicio */
+.inicio{display:flex;flex-direction:column;justify-content:flex-end;align-items:center;min-height:calc(100svh - 4rem);padding-bottom:7vh;background:var(--fondo) url("fondo_hero.jpg") center/cover no-repeat;text-align:center}
+.inicio p{margin:0 auto 1.25rem;max-width:46ch}
+.acciones{display:flex;flex-wrap:wrap;gap:.75rem;justify-content:center}
+
+/* Páginas interiores */
+.pagina{padding:4.5rem 0 5rem;background:radial-gradient(ellipse 60% 40% at 50% 0,rgba(25,227,212,.12),transparent)}
+.pagina h2{margin-bottom:1rem}
+.rejilla{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1.25rem;margin-top:2rem}
+.tarjeta{background:var(--panel);border:1px solid var(--linea);border-radius:14px;padding:1.5rem}
+.tarjeta p{margin:0;font-size:.98rem}
+.tarjeta--cian{border-color:var(--cian);box-shadow:0 0 28px rgba(25,227,212,.18)}
+.dos{display:grid;grid-template-columns:1fr 1fr;gap:3rem}
+.principios{list-style:none;margin:0;padding:0;display:grid;gap:1.25rem;align-content:start}
+.principios li{border-left:3px solid var(--cian);padding-left:1rem;color:var(--suave)}
+.principios strong{display:block;color:var(--texto);font:italic 700 1.15rem var(--titulos)}
+.aviso{margin-top:2rem;padding:1.1rem 1.4rem;border:1px solid var(--linea);border-left:4px solid var(--cian);border-radius:0 12px 12px 0;background:var(--panel)}
+.aviso p{margin:0;max-width:none}.aviso strong{color:var(--texto)}
+
+/* Formulario */
+.formulario{display:grid;grid-template-columns:1fr 1fr;gap:1.1rem 1.25rem;max-width:720px;margin-top:2rem;padding:2rem;background:var(--panel);border:1px solid var(--linea);border-radius:14px}
+.campo{display:flex;flex-direction:column;gap:.35rem}
+.ancho{grid-column:1/-1}
+label{font-weight:600;font-size:.95rem}
+input,select,textarea{font:inherit;color:var(--texto);background:#020d15;border:1.5px solid var(--linea);border-radius:8px;padding:.7rem .85rem;color-scheme:dark}
+input:focus,select:focus,textarea:focus{border-color:var(--cian);outline:none;box-shadow:0 0 0 3px rgba(25,227,212,.25)}
+textarea{min-height:7rem;resize:vertical}
+.legal{display:flex;gap:.6rem;align-items:flex-start;font-weight:400;font-size:.88rem;color:var(--suave)}
+.legal input{margin-top:.3rem}
+.formulario .boton{justify-self:start}
+
+/* Pie con Instagram */
+.pie{border-top:1px solid var(--linea);padding:2rem 0;text-align:center;font-size:.92rem;color:var(--suave)}
+.pie p{margin:.75rem auto 0;max-width:none}
+.instagram{display:inline-flex;width:52px;height:52px;align-items:center;justify-content:center;border-radius:50%;color:var(--cian);box-shadow:inset 0 0 0 2px var(--cian);transition:background .2s,box-shadow .2s}
+.instagram:hover{background:rgba(25,227,212,.14);box-shadow:inset 0 0 0 2px var(--cian),0 0 20px rgba(25,227,212,.4)}
+.instagram svg{width:26px;height:26px}
+
+@media(max-width:800px){
+  .dos,.formulario{grid-template-columns:1fr}
+  .formulario{padding:1.4rem}
+  .inicio{min-height:0;aspect-ratio:4/3;background-size:200% auto;background-position:center top;justify-content:flex-end;padding-bottom:1rem}
+  .inicio p{display:none}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.boton,.instagram{transition:none}}
+
+/* Ofertas */
+.ico{width:54px;height:54px;flex:none}
+.subtitulo{margin:2.5rem 0 1rem;font-size:clamp(1.5rem,3vw,2rem);color:var(--cian);text-shadow:0 0 18px rgba(25,227,212,.45)}
+.ofertas{display:grid;gap:1rem}
+.ofertas--aparte{margin-top:1rem}
+.oferta{display:grid;grid-template-columns:auto 1fr auto;gap:1.25rem;align-items:center;padding:1.1rem 1.4rem;background:linear-gradient(180deg,rgba(25,227,212,.07),rgba(6,20,29,.9));border:1.5px solid rgba(25,227,212,.55);border-radius:18px;box-shadow:0 0 22px rgba(25,227,212,.16),inset 0 0 18px rgba(25,227,212,.06)}
+.oferta-icono{display:flex;align-items:center;gap:.5rem;min-width:84px;padding-right:1.25rem;border-right:1px solid var(--linea);color:#cdf6f2}
+.oferta-icono .ico{width:46px;height:46px}
+.mas{font:700 1.3rem var(--titulos);color:var(--cian)}
+.oferta h3{margin:0 0 .6rem;font-size:1.2rem;color:#fff}
+.precios{display:flex;flex-wrap:wrap;gap:.5rem;list-style:none;margin:0;padding:0}
+.precios li{display:flex;gap:.55rem;align-items:baseline;padding:.3rem .9rem;background:rgba(2,13,21,.8);border:1px solid var(--linea);border-radius:10px}
+.precios span{color:var(--texto);font:italic 600 .95rem var(--titulos)}
+.precios b{color:var(--cian);font:italic 800 1.3rem var(--titulos);text-shadow:0 0 12px rgba(25,227,212,.5)}
+.nota{margin:.6rem 0 0;font-size:.92rem;font-style:italic}
+.boton--pedir{padding:.7rem 1.5rem}
+.consulta{margin:2rem auto 0;text-align:center}
+@media(max-width:700px){
+  .oferta{grid-template-columns:auto 1fr;padding:1rem}
+  .boton--pedir{grid-column:1/-1;text-align:center}
+  .oferta-icono{min-width:0;padding-right:.9rem;flex-direction:column;gap:.1rem}
+  .oferta-icono .ico{width:36px;height:36px}
+}
