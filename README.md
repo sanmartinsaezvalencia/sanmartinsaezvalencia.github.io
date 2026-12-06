@@ -18,7 +18,7 @@ Web oficial de **San Martín Sáez**, un negocio de reparación y mantenimiento 
 
 ## ✨ Sobre la web
 
-Somos **Jacobo y Alejandro San Martín Sáez**. En diciembre de 2026 pusimos en marcha este negocio para ayudar a que los ordenadores duren más. Nos ocupamos tanto del hardware como del software, desde limpiar un equipo y renovar su pasta térmica hasta instalar el sistema operativo y sus controladores.
+Somos **Jacobo San Martín Sáez y Alejandro San Martín Sáez**. En diciembre de 2026 pusimos en marcha este negocio para ayudar a que los ordenadores duren más. Nos ocupamos tanto del hardware como del software, desde limpiar un equipo y renovar su pasta térmica hasta instalar el sistema operativo y sus controladores.
 
 En la web puedes ver qué incluye cada servicio, comparar precios y elegir un pack si quieres aprovechar la misma puesta a punto para hacer varias cosas.
 
